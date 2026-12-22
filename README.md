@@ -5,7 +5,7 @@
 
 ## 받기
 
-**[JukuJukuTime.dmg 내려받기](https://github.com/mummoops/jukujuku-time/releases/latest/download/JukuJukuTime.dmg)**
+**[JukuJukuTime.dmg 내려받기](https://github.com/uvtah/jukujuku-time/releases/latest/download/JukuJukuTime.dmg)**
 
 1. DMG를 열고 `JukuJuku Time`을 `Applications`(응용 프로그램) 폴더로 끌어다 놓기
 2. 처음 열 때 "확인되지 않은 개발자" 경고가 나오면: 응용 프로그램 폴더에서 앱을 **우클릭 → 열기 → 열기**
@@ -35,4 +35,4 @@ JukuJuku Time은 팬이 취미로 만든 비공식 프로그램이에요. 원작
 - 파일이나 링크를 건네는 대가로 **팔로우, 댓글, 돈 등을 요구하는 것도 안 됩니다.**
 
 다른 분께 소개할 때는 이 페이지 주소를 그대로 공유해 주세요.
-https://github.com/mummoops/jukujuku-time
+https://github.com/uvtah/jukujuku-time
